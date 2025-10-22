@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Science of Smoke: Biomass Burning</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and our custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'fire-red': '#D62828',
+                        'flame-orange': '#F77F00',
+                        'sun-yellow': '#FCBF49',
+                        'dark-bg': '#333333',
+                        'light-text': '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Enable smooth scrolling across the page when using anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom styles for aesthetic enhancements */
+        .shadow-fire {
+            box-shadow: 0 10px 20px rgba(247, 127, 0, 0.5), 0 0 10px rgba(252, 191, 73, 0.7);
+        }
+        .text-stroke {
+            /* Text stroke effect for the main title, inspired by the infographic's style */
+            -webkit-text-stroke: 1.5px #333333;
+            text-stroke: 1.5px #333333;
+        }
+    </style>
+    <!-- Use Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark-bg text-light-text font-sans antialiased">
+
+    <!-- Header & Hero Section -->
+    <header class="bg-fire-red p-6 lg:p-10 shadow-fire">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-sun-yellow text-stroke leading-tight tracking-wider">
+                THE SCIENCE OF SMOKE
+            </h1>
+            <p class="mt-2 text-xl sm:text-2xl text-light-text font-medium italic">
+                TURNING FIRE'S WASTE INTO EARTH'S TREASURE
+            </p>
+        </div>
+    </header>
+
+    <!-- Group Information Section -->
+    <section class="max-w-7xl mx-auto p-4 sm:p-8 pt-4 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-fire-red mb-2">GROUP 7</h2>
+        <p class="text-xl sm:text-2xl font-medium text-flame-orange mb-4">11 - ST. AGATHA</p>
+        <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-lg text-light-text/90">
+            <span class="font-semibold">AQUINO, AUDRICK JOHN BUMACOD</span>
+            <span class="font-semibold">DIZON, STEVEN LIEL AGUB</span>
+            <span class="font-semibold">GUEVARRA, RHIANNA JIMENEZ</span>
+            <span class="font-semibold">MALLARI, HANZ KURT CASTRO</span>
+            <span class="font-semibold">MERCADO, AYEN REY CUNANAN</span>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-8">
+
+        <!-- Navigation Guide/Menu (Table of Contents) -->
+        <nav class="sticky top-0 z-10 bg-dark-bg/95 backdrop-blur-sm p-3 mb-8 rounded-xl shadow-fire border-2 border-flame-orange/50">
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-4 text-sm sm:text-base font-semibold">
+                <a href="#what-section" class="text-light-text hover:text-sun-yellow transition duration-200 p-2 rounded-lg bg-dark-bg/50 hover:bg-fire-red/70">WHAT</a>
+                <a href="#where-section" class="text-light-text hover:text-sun-yellow transition duration-200 p-2 rounded-lg bg-dark-bg/50 hover:bg-fire-red/70">WHERE</a>
+                <a href="#how-section" class="text-light-text hover:text-sun-yellow transition duration-200 p-2 rounded-lg bg-dark-bg/50 hover:bg-fire-red/70">CHEMISTRY (HOW)</a>
+                <a href="#conversion-section" class="text-light-text hover:text-sun-yellow transition duration-200 p-2 rounded-lg bg-dark-bg/50 hover:bg-fire-red/70">CONVERSION</a>
+                <a href="#references-section" class="text-light-text hover:text-sun-yellow transition duration-200 p-2 rounded-lg bg-dark-bg/50 hover:bg-fire-red/70">REFERENCES</a>
+            </div>
+        </nav>
+
+        <!-- WHAT: Overview Section -->
+        <section id="what-section" class="mb-12 bg-flame-orange/20 p-6 rounded-xl border-t-4 border-flame-orange shadow-md">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-sun-yellow">WHAT is Biomass Burning?</h2>
+            <p class="text-lg leading-relaxed text-light-text">
+                Biomass burning refers to the combustion of organic materials, such as plant matter and agricultural
+                residues, which serve as the primary fuel source. This process occurs in various settings, including
+                natural ecosystems and human-altered landscapes. When ignited, these materials produce energy
+                (heat and light) for cooking and electricity generation.
+            </p>
+            <p class="mt-3 text-lg leading-relaxed text-light-text">
+                However, combustion also releases gases and particulate matter, contributing to air pollution and
+                greenhouse gas emissions. While biomass burning is significant to the carbon cycle (releasing CO₂),
+                the regrowth of plants can help sequester some of this carbon. It also plays an important role in land
+                management by assisting in clearing land and reducing wildfire risk.
+            </p>
+        </section>
+
+        <!-- WHERE: Locations Section -->
+        <section id="where-section" class="mb-12">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-fire-red">WHERE It Occurs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Natural Ecosystems -->
+                <div class="bg-flame-orange p-6 rounded-lg shadow-fire">
+                    <h3 class="text-xl font-semibold mb-3 text-dark-bg">NATURAL ECOSYSTEMS</h3>
+                    <p class="text-dark-bg">
+                        In forests, grasslands, and savannas, wildfires may erupt due to natural events like lightning strikes,
+                        volcanic activity, and extreme weather conditions. These wildfires play an essential role in certain
+                        ecosystems by rejuvenating vegetation and maintaining ecological balance.
+                    </p>
+                </div>
+
+                <!-- Agricultural Landscapes -->
+                <div class="bg-sun-yellow p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-3 text-dark-bg">AGRICULTURAL LANDSCAPES</h3>
+                    <p class="text-dark-bg">
+                        Farmers engage in controlled burning of agricultural residues (straw, husks, leaves) after harvesting.
+                        This "slash-and-burn" technique clears fields, enhances soil fertility by returning nutrients, and
+                        controls pests and diseases.
+                    </p>
+                </div>
+
+                <!-- Households -->
+                <div class="bg-sun-yellow p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-3 text-dark-bg">HOUSEHOLDS</h3>
+                    <p class="text-dark-bg">
+                        Many households, particularly in developing regions with limited access to modern energy, rely on
+                        biomass fuels like firewood, charcoal, and animal dung for cooking and heating.
+                    </p>
+                </div>
+
+                <!-- Industrial Production -->
+                <div class="bg-flame-orange p-6 rounded-lg shadow-fire">
+                    <h3 class="text-xl font-semibold mb-3 text-dark-bg">INDUSTRIAL PRODUCTION</h3>
+                    <p class="text-dark-bg">
+                        Biomass (wood chips, pellets) is increasingly used in industrial settings and power plants as a
+                        renewable energy source to generate electricity and heat, offering a more sustainable alternative to fossil fuels.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW: Section -->
+        <section id="how-section" class="mb-12 bg-fire-red/20 p-6 rounded-xl border-t-4 border-fire-red shadow-md">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-sun-yellow">HOW It Works (Chemistry of Combustion)</h2>
+
+            <!-- Reactants -->
+            <div class="mb-6">
+                <h3 class="text-2xl font-semibold mb-2 text-fire-red border-b border-fire-red pb-1">REACTANTS</h3>
+                <ul class="list-disc ml-6 space-y-2">
+                    <li class="text-lg">
+                        <span class="font-bold text-flame-orange">Biomass (Organic Matter):</span> Consists of organic compounds (C, H, O), such as glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>), which form the fuel source.
+                    </li>
+                    <li class="text-lg">
+                        <span class="font-bold text-flame-orange">Oxygen (O<sub>2</sub>):</span> The essential diatomic molecule from the atmosphere that acts as the oxidizing agent to facilitate the combustion process.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Products -->
+            <div class="mb-6">
+                <h3 class="text-2xl font-semibold mb-2 text-fire-red border-b border-fire-red pb-1">PRODUCTS</h3>
+                <ul class="list-disc ml-6 space-y-2">
+                    <li class="text-lg">
+                        <span class="font-bold text-flame-orange">Energy:</span> Released as <span class="text-sun-yellow">Heat</span> and <span class="text-sun-yellow">Light</span> (flame).
+                    </li>
+                    <li class="text-lg">
+                        <span class="font-bold text-flame-orange">Carbon Dioxide (CO<sub>2</sub>):</span> Greenhouse gas produced as carbon reacts with oxygen.
+                    </li>
+                    <li class="text-lg">
+                        <span class="font-bold text-flame-orange">Water Vapor (H<sub>2</sub>O):</span> Forms from the combination of hydrogen and oxygen.
+                    </li>
+                </ul>
+                <p class="mt-4 italic text-sm text-light-text/80">Simplified Equation: BIOMASS + AIR &rarr; CARBON DIOXIDE + WATER VAPOR + ASH + HEAT</p>
+            </div>
+
+            <!-- Factors Affecting Combustion (INTERACTIVE/COLLAPSIBLE SECTION) -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-4 text-fire-red border-b border-fire-red pb-1">FACTORS AFFECTING COMBUSTION EFFICIENCY (Click to expand)</h3>
+                <div class="space-y-3">
+                    <!-- Factor 1: Moisture -->
+                    <div class="rounded-lg overflow-hidden">
+                        <button class="factor-toggle flex justify-between items-center w-full bg-flame-orange hover:bg-flame-orange/80 p-4 font-bold text-dark-bg transition duration-300 rounded-lg shadow-md" data-target="moisture-content">
+                            <span>Percentage Composition (Moisture)</span>
+                            <span class="toggle-icon text-2xl font-extrabold">+</span>
+                        </button>
+                        <div id="moisture-content" class="factor-content bg-dark-bg/50 p-4 hidden transition duration-300">
+                            <p class="text-sm mt-1">
+                                <span class="font-semibold text-sun-yellow">Overly Moist Biomass</span> requires more energy to evaporate water, leading to lower temperatures, incomplete combustion, and excess smoke/harmful byproducts (tar, particulate matter). <span class="font-semibold text-sun-yellow">Drier Biomass</span> burns more efficiently with higher temperatures and cleaner emissions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Factor 2: Temperature -->
+                    <div class="rounded-lg overflow-hidden">
+                        <button class="factor-toggle flex justify-between items-center w-full bg-flame-orange hover:bg-flame-orange/80 p-4 font-bold text-dark-bg transition duration-300 rounded-lg shadow-md" data-target="temperature-content">
+                            <span>Temperature</span>
+                            <span class="toggle-icon text-2xl font-extrabold">+</span>
+                        </button>
+                        <div id="temperature-content" class="factor-content bg-dark-bg/50 p-4 hidden transition duration-300">
+                            <p class="text-sm mt-1">
+                                <span class="font-semibold text-sun-yellow">Higher Temperatures</span> generally improve combustion completeness (fewer CO/hydrocarbons). <span class="font-semibold text-sun-yellow">Excessively High Temperatures</span> can cause Nitrogen Oxides (NO<sub>x</sub>) to form, contributing to smog and ground-level ozone.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Factor 3: Fuel-to-Air Ratio -->
+                    <div class="rounded-lg overflow-hidden">
+                        <button class="factor-toggle flex justify-between items-center w-full bg-flame-orange hover:bg-flame-orange/80 p-4 font-bold text-dark-bg transition duration-300 rounded-lg shadow-md" data-target="ratio-content">
+                            <span>Volume & Pressure (Fuel-to-Air Ratio)</span>
+                            <span class="toggle-icon text-2xl font-extrabold">+</span>
+                        </button>
+                        <div id="ratio-content" class="factor-content bg-dark-bg/50 p-4 hidden transition duration-300">
+                            <p class="text-sm mt-1">
+                                Controlling the <span class="font-semibold text-sun-yellow">volume of fuel</span> and <span class="font-semibold text-sun-yellow">pressure of supplied air</span> is crucial. Maintaining an optimal fuel-to-air ratio enhances combustion efficiency, maximizes energy output, and reduces harmful emissions in controlled systems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY BURN IT FOR SMOKE? - Conversion Section -->
+        <section id="conversion-section" class="mb-12">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-flame-orange text-center">
+                WHY BURN IT FOR SMOKE? CONVERT IT FOR SOIL!
+            </h2>
+            <p class="text-xl text-center italic mb-8">
+                Shift away from harmful open burning and embrace simple, effective methods to produce invaluable resources.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- 1. Biochar -->
+                <div class="bg-fire-red/80 p-6 rounded-xl shadow-fire">
+                    <h3 class="text-2xl font-bold text-sun-yellow mb-3">1. Biochar ("Black Gold Fertilizer")</h3>
+                    <p class="font-semibold mb-2">Process: Slow Pyrolysis</p>
+                    <p class="mb-3">
+                        Harness dry agricultural remnants (rice husks, corn stalks, dead wood) and heat them in a
+                        kiln or metal drum with minimal air exposure (slow pyrolysis). This prevents turning to ash.
+                    </p>
+                    <p class="font-semibold text-dark-bg bg-sun-yellow p-2 rounded">
+                        Benefit: Biochar improves water and nutrient retention in soil, leading to healthier crops and reduced reliance on costly fertilizers.
+                    </p>
+                </div>
+
+                <!-- 2. Composting -->
+                <div class="bg-fire-red/80 p-6 rounded-xl shadow-fire">
+                    <h3 class="text-2xl font-bold text-sun-yellow mb-3">2. Composting (Natural Recycling)</h3>
+                    <p class="font-semibold mb-2">Process: Natural Decomposition</p>
+                    <p class="mb-3">
+                        Utilize wet organic waste (manure, kitchen scraps, leaves) in a pile, allowing natural bacteria
+                        to break it down over weeks with occasional turning.
+                    </p>
+                    <p class="font-semibold text-dark-bg bg-sun-yellow p-2 rounded">
+                        Benefit: Nutrient-rich compost fosters long-term soil health, surpassing chemical alternatives, perfect for gardens and fields.
+                    </p>
+                </div>
+
+                <!-- 3. Biogas and Digestate -->
+                <div class="bg-fire-red/80 p-6 rounded-xl shadow-fire">
+                    <h3 class="text-2xl font-bold text-sun-yellow mb-3">3. Biogas and Digestate</h3>
+                    <p class="font-semibold mb-2">Process: Anaerobic Digestion</p>
+                    <p class="mb-3">
+                        Place wet animal waste (manure mixed with water) into a simple, airtight biodigester where
+                        bacteria break it down in an oxygen-free environment.
+                    </p>
+                    <p class="font-semibold mb-1 text-dark-bg bg-sun-yellow p-2 rounded">
+                        Products: Biogas (clean, flammable Methane fuel for cooking) and Digestate (sanitized, high-quality organic fertilizer).
+                    </p>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- References Section -->
+        <section id="references-section" class="mb-12 p-6 rounded-xl border-t-4 border-sun-yellow bg-dark-bg/50">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-sun-yellow">References (APA 7th Edition)</h2>
+            <ul class="space-y-4 text-sm sm:text-base">
+                <li>
+                    Ayilara, M. S., Olanrewaju, O. S., Babalola, O. O., & Odeyemi, O. (2020). <span class="italic">Waste management through composting: Challenges and potentials</span>. Sustainability, 12(11), 4456. 
+                    <a href="https://doi.org/10.3390/su12114456" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://doi.org/10.3390/su12114456</a>
+                </li>
+                <li>
+                    Ciolkosz, D. (2019). <span class="italic">Introduction to biomass combustion</span>. Farm Energy. 
+                    <a href="https://farm-energy.extension.org/introduction-to-biomass-combustion/" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://farm-energy.extension.org/introduction-to-biomass-combustion/</a>
+                </li>
+                <li>
+                    Climate & Clean Air Coalition. (2022). <span class="italic">Biogas, a climate and clean air solution with many benefits</span>. 
+                    <a href="https://www.ccacoalition.org/news/biogas-climate-and-clean-air-solution-many-benefits" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://www.ccacoalition.org/news/biogas-climate-and-clean-air-solution-many-benefits</a>
+                </li>
+                <li>
+                    Energy Information Administration. (2023). <span class="italic">Biomass explained: Biomass and the environment</span>. U.S. Energy Information Administration. 
+                    <a href="https://www.eia.gov/energyexplained/biomass/biomass-and-the-environment.php" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://www.eia.gov/energyexplained/biomass/biomass-and-the-environment.php</a>
+                </li>
+                <li>
+                    International Biochar Initiative. (n.d.). <span class="italic">About biochar</span>. 
+                    <a href="https://biochar-international.org/about-biochar/" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://biochar-international.org/about-biochar/</a>
+                </li>
+                <li>
+                    Kasinath, A., Varghese, J., & Nair, R. (2021). <span class="italic">Biomass in biogas production: Pretreatment and codigestion</span>. Renewable and Sustainable Energy Reviews, 150, 111509. 
+                    <a href="https://doi.org/10.1016/j.rser.2021.111509" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://doi.org/10.1016/j.rser.2021.111509</a>
+                </li>
+                <li>
+                    Valavanidis, A. (2021). <span class="italic">Forest wildfires and biomass burning as contributors to global air pollution: Influence of atmospheric air chemistry, hazardous levels of pollutants and infectious agents</span>. Scientific Reviews. 
+                    <a href="https://www.researchgate.net/publication/348778905_Forest_Wildfires_and_Biomass_Burning_as_Contributors_to_Global_Air_Pollution_Influence_of_atmospheric_air_chemistry_hazardous_levels_of_pollutants_and_infectious_agents" target="_blank" class="text-flame-orange hover:text-fire-red underline break-all">https://www.researchgate.net/publication/348778905_Forest_Wildfires_and_Biomass_Burning_as_Contributors_to_Global_Air_Pollution_Influence_of_atmospheric_air_chemistry_hazardous_levels_of_pollutants_and_infectious_agents</a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="bg-flame-orange p-6 text-center mt-12">
+        <p class="text-dark-bg text-sm">
+            Chemistry in the System Performance Task
+        </p>
+    </footer>
+
+    <!-- INTERACTIVITY JAVASCRIPT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggles = document.querySelectorAll('.factor-toggle');
+
+            toggles.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetId = button.getAttribute('data-target');
+                    const content = document.getElementById(targetId);
+                    const icon = button.querySelector('.toggle-icon');
+
+                    // Toggle visibility
+                    const isHidden = content.classList.contains('hidden');
+                    if (isHidden) {
+                        // Open current one
+                        content.classList.remove('hidden');
+                        icon.textContent = '–'; // Change to minus sign
+                        
+                        // Close other open factors (Accordion effect)
+                        toggles.forEach(otherButton => {
+                            const otherTargetId = otherButton.getAttribute('data-target');
+                            const otherContent = document.getElementById(otherTargetId);
+                            const otherIcon = otherButton.querySelector('.toggle-icon');
+                            if (otherTargetId !== targetId && !otherContent.classList.contains('hidden')) {
+                                otherContent.classList.add('hidden');
+                                otherIcon.textContent = '+';
+                            }
+                        });
+                    } else {
+                        // Close current one
+                        content.classList.add('hidden');
+                        icon.textContent = '+'; // Change back to plus sign
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
